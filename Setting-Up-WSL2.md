@@ -2,4 +2,4 @@
 2. Update Root Password
 3. Install OhMyBash (Optional)
 4. Install Essentials:
-  - yq
+    - yq
